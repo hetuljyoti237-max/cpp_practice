@@ -1,0 +1,33 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Debug/build output
+bin/
+obj/
+Debug/
+Release/
+build/
+cmake-build-*/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.cbp
+*.layout
+*.depend
+*.workspace
+*.sublime-workspace
+*.sublime-project
+
+# Temporary files
+*~
+*.tmp
+tempCodeRunnerFile.cpp
+.DS_Store
+Thumbs.db
